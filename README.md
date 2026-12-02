@@ -163,6 +163,7 @@ The newest and fastest moving category. Most entries here are under a year old.
 
 | Server | What it does | Type | Auth | Stars | Updated |
 | --- | --- | --- | --- | --- | --- |
+| [GEO & AI Search Readiness Auditor (Apify)](https://apify.com/outstanding_people_bgp/geo-ai-readiness-auditor) | 6-dimension GEO/AEO audit (12 AI crawlers in robots.txt, llms.txt, JSON-LD, SPA trap) + auto-generated llms.txt via Apify MCP (`mcp.apify.com`) | Remote | API key | n/a | live |
 | [RankSpot](https://www.rankspot.ai/) | Visibility across ChatGPT, Claude, Gemini and AI Overviews, plus weekly actions | Remote | OAuth | n/a | live |
 | [Peec AI](https://docs.peec.ai/mcp/introduction) | Brand visibility, sentiment and citations, official server | Remote | API key | n/a | live |
 | [thein-art/mcp-server-peecai](https://github.com/thein-art/mcp-server-peecai) | Community Peec.ai server with 38 tools and full CRUD | Local | API key | 2 | 2026-06-22 |
