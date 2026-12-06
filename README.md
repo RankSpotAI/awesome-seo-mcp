@@ -76,6 +76,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | Peec AI | `https://api.peec.ai/mcp` |
 | SEOmonitor | `https://mcp.seomonitor.com` |
 | RankSpot | `https://mcp.rankspot.ai` |
+| CitedBy | `https://citedby.eu/mcp` |
 
 ## Google Search Console
 
@@ -169,6 +170,7 @@ The newest and fastest moving category. Most entries here are under a year old.
 | [bestaiinsider/ai-visibility-mcp](https://github.com/bestaiinsider/ai-visibility-mcp) | Audits robots.txt per bot, JSON-LD, llms.txt and brand mentions in answers | Local | API key | 1 | 2026-05-23 |
 | [maxaeo/maxaeo-ai-visibility-mcp](https://github.com/maxaeo/maxaeo-ai-visibility-mcp) | Local-first GEO and AEO audit covering llms.txt, schema and crawler readiness | Local | None | 2 | 2026-11-24 |
 | [migkast/seoforgpt-mcp](https://github.com/migkast/seoforgpt-mcp) | Brand visibility in AI answers, competitor monitoring and cited sources | Local | API key | 2 | 2026-10-29 |
+| [citedby-eu/citedby-mcp](https://github.com/citedby-eu/citedby-mcp) | Checks a page, AI-crawler access, llms.txt and backlinks for any site; free, read-only, no account | Remote | None | 0 | 2026-11-30 |
 | [Instilla-AI/seontology-mcp-server](https://github.com/Instilla-AI/seontology-mcp-server) | Semantic SEO analysis using the SEOntology vocabulary | Local | None | 0 | 2025-09-04 |
 
 ## Indexing, sitemaps and llms.txt
