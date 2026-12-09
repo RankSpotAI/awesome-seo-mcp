@@ -76,6 +76,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | Peec AI | `https://api.peec.ai/mcp` |
 | SEOmonitor | `https://mcp.seomonitor.com` |
 | RankSpot | `https://mcp.rankspot.ai` |
+| ZeroRank | `https://api.zerorank.ai/mcp` |
 
 ## Google Search Console
 
@@ -170,6 +171,7 @@ The newest and fastest moving category. Most entries here are under a year old.
 | [maxaeo/maxaeo-ai-visibility-mcp](https://github.com/maxaeo/maxaeo-ai-visibility-mcp) | Local-first GEO and AEO audit covering llms.txt, schema and crawler readiness | Local | None | 2 | 2026-11-24 |
 | [migkast/seoforgpt-mcp](https://github.com/migkast/seoforgpt-mcp) | Brand visibility in AI answers, competitor monitoring and cited sources | Local | API key | 2 | 2026-10-29 |
 | [Instilla-AI/seontology-mcp-server](https://github.com/Instilla-AI/seontology-mcp-server) | Semantic SEO analysis using the SEOntology vocabulary | Local | None | 0 | 2025-09-04 |
+| [ZeroRank-AI/zerorank](https://github.com/ZeroRank-AI/zerorank) | Tracks brand and competitor rankings for buyer prompts and exposes the sources cited in AI answers | Remote | OAuth | 0 | 2026-11-27 |
 
 ## Indexing, sitemaps and llms.txt
 
