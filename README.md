@@ -64,6 +64,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | [Apify](https://github.com/apify/apify-mcp-server) | Thousands of prebuilt scrapers including SERP, maps and marketplace crawlers | Remote | API key | 19683 | 2026-12-07 |
 | [Bright Data](https://github.com/brightdata/brightdata-mcp) | Web access at scale, SERP scraping without getting blocked | Local | API key | 2803 | 2026-12-06 |
 | [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) | SERP and web scraping through the Oxylabs proxy network | Local | API key | 106 | 2026-12-07 |
+| [CorpusIQ](https://github.com/CorpusIQ/corpusiq-docs) | Search Console, Bing Webmaster, GA4, Google Ads and 40+ other business systems behind one read-only endpoint, each figure cited to its source | Remote | OAuth | 30 | 2026-12-10 |
 
 **Endpoints for the remote ones**, so you do not have to dig through docs:
 
