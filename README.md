@@ -149,6 +149,7 @@ See also SerpApi, Bright Data, Oxylabs and Apify in [Official servers](#official
 | [houtini-ai/seo-audit](https://github.com/houtini-ai/seo-audit) | Merges a first-party crawl with GSC, DataForSEO and Majestic into one audit | Local | API key | 109 | 2026-12-05 |
 | [cmg8431/web-meta-scraper](https://github.com/cmg8431/web-meta-scraper) | Extracts Open Graph, JSON-LD and media metadata with SEO validation | Local | None | 12 | 2026-02-23 |
 | [mgsrevolver/seo-inspector-mcp](https://github.com/mgsrevolver/seo-inspector-mcp) | Scans a project for common on-page SEO issues without leaving the editor | Local | None | 7 | 2025-03-07 |
+| [seoonpage/seo-mcp-server](https://github.com/seoonpage/seo-mcp-server) | Page and site audits for Google and AI search: AI crawler access, JSON-LD, hreflang, internal links and log files, with fixes as code, a pull request or WordPress changes the owner approves | Remote | None | 4 | 2026-12-14 |
 | [Docker-Hunterpedia/seo-mcp-server](https://github.com/Docker-Hunterpedia/seo-mcp-server) | General SEO validation and analysis, ships as a Docker image | Local | None | 2 | 2026-12-02 |
 
 ## Page speed and Core Web Vitals
