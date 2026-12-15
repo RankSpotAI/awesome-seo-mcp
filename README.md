@@ -131,6 +131,7 @@ Multiple SEO functions behind one connection, mostly community wrappers around v
 | [TeamDay-AI/se-ranking-mcp](https://github.com/TeamDay-AI/se-ranking-mcp) | SE Ranking fork adding per-request credentials, useful for agencies | Local | API key | 1 | 2026-04-20 |
 | [Minh42/seomatic-mcp](https://github.com/Minh42/seomatic-mcp) | Search Console, keywords, backlinks and AI visibility with approval-gated actions | Remote | API key | 1 | 2026-12-07 |
 | [ezbiz-services/mcp-seo-marketing](https://github.com/ezbiz-services/mcp-seo-marketing) | Keyword research, SERP analysis, backlink checking, content optimisation | Local | API key | 0 | 2026-02-28 |
+| [CancelYourSaas/seo-mcp](https://github.com/CancelYourSaas/seo-mcp) | Site crawls, Search Console, GA4, Bing Webmaster, IndexNow and an AI-search readiness check (crawler access, structured data, llms.txt) | Local | None | 0 | 2026-12-12 |
 
 ## SERP and web data
 
