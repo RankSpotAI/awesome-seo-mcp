@@ -76,6 +76,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | Peec AI | `https://api.peec.ai/mcp` |
 | SEOmonitor | `https://mcp.seomonitor.com` |
 | RankSpot | `https://mcp.rankspot.ai` |
+| FineData | `https://mcp.finedata.ai/mcp` |
 
 ## Google Search Console
 
@@ -137,6 +138,7 @@ Multiple SEO functions behind one connection, mostly community wrappers around v
 | Server | What it does | Type | Auth | Stars | Updated |
 | --- | --- | --- | --- | --- | --- |
 | [marcopesani/mcp-server-serper](https://github.com/marcopesani/mcp-server-serper) | Serper API search plus webpage scraping | Local | API key | 172 | 2026-12-14 |
+| [quality-network/finedata-mcp](https://github.com/quality-network/finedata-mcp) | Web scraping and page extraction, including JavaScript-rendered pages, with Markdown or JSON output | Remote | API key | 0 | 2026-12-19 |
 
 See also SerpApi, Bright Data, Oxylabs and Apify in [Official servers](#official-servers).
 
