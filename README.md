@@ -88,6 +88,7 @@ Google has no official GSC MCP server as of September 2026, so this category is 
 | [surendranb/google-search-console-mcp](https://github.com/surendranb/google-search-console-mcp) | GSC across Claude, Cursor, Windsurf and other clients | Local | Google OAuth | 47 | 2026-12-16 |
 | [Magdoub/awesome-gsc-mcp](https://github.com/Magdoub/awesome-gsc-mcp) | 27 tools with a caching layer and rate limiting | Local | Google OAuth | 14 | 2026-02-25 |
 | [serpfire/gsc-mcp-server](https://github.com/serpfire/gsc-mcp-server) | GSC plus built-in keyword cannibalisation detection | Local | Google OAuth | 10 | 2026-12-13 |
+| [lkoudal/seoperception-mcp](https://github.com/lkoudal/seoperception-mcp) | Hosted server for stored Search Console data, a crawl of the site and a ranked list of fixes; 9 read tools and 1 optional tool that marks fixes done or ignored | Remote | OAuth | 0 | 2026-11-25 |
 
 ## Bing Webmaster Tools
 
