@@ -137,6 +137,7 @@ Multiple SEO functions behind one connection, mostly community wrappers around v
 | Server | What it does | Type | Auth | Stars | Updated |
 | --- | --- | --- | --- | --- | --- |
 | [marcopesani/mcp-server-serper](https://github.com/marcopesani/mcp-server-serper) | Serper API search plus webpage scraping | Local | API key | 172 | 2026-12-14 |
+| [AceDataCloud/SerpMCP](https://github.com/AceDataCloud/SerpMCP) | Structured Google web, image and news results with country and language filters | Local | API key | 1 | 2026-12-15 |
 
 See also SerpApi, Bright Data, Oxylabs and Apify in [Official servers](#official-servers).
 
