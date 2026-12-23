@@ -51,6 +51,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | [Ahrefs](https://docs.ahrefs.com/docs/mcp/) | Backlinks, keyword difficulty, competitor organic keywords, traffic history | Remote | OAuth | n/a | live |
 | [Semrush](https://developer.semrush.com/api/v4/introduction/semrush-mcp/) | Core SEO data, Trends market intelligence, read-only Projects data | Remote | OAuth | n/a | live |
 | [SE Ranking](https://seranking.com/api/integrations/mcp/) | 180+ tools covering keywords, backlinks, rank tracking, site audits, AI visibility | Remote | API key | n/a | live |
+| [Sitechecker](https://docs.sitechecker.pro/mcp/introduction/) | Daily rankings, site audits, content change monitoring, GSC, GA4 and AI visibility for your own projects, read-only | Remote | OAuth | n/a | live |
 | [DataForSEO](https://github.com/dataforseo/mcp-server-typescript) | Raw SERP, keyword, backlink, on-page and domain analytics data across 12 API groups | Local | API key | 272 | 2026-12-09 |
 | [SerpApi](https://github.com/serpapi/serpapi-mcp) | Live results from Google, Bing, Baidu, YouTube and other engines | Local | API key | 199 | 2026-12-21 |
 | [Screaming Frog](https://www.screamingfrog.co.uk/blog/seo-spider-24/) | Native MCP in SEO Spider 24.0+, run and query crawls in natural language | Local | Paid licence | n/a | v24.0+ |
@@ -72,6 +73,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | Ahrefs | `https://api.ahrefs.com/mcp/mcp` |
 | Semrush | `https://mcp.semrush.com/claude/v1/mcp` |
 | SE Ranking | `https://api.seranking.com/mcp` |
+| Sitechecker | `https://mcp.sitechecker.pro/mcp` |
 | Local Falcon | `https://mcp.localfalcon.com` |
 | Peec AI | `https://api.peec.ai/mcp` |
 | SEOmonitor | `https://mcp.seomonitor.com` |
