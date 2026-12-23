@@ -64,6 +64,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | [Apify](https://github.com/apify/apify-mcp-server) | Thousands of prebuilt scrapers including SERP, maps and marketplace crawlers | Remote | API key | 21843 | 2026-12-21 |
 | [Bright Data](https://github.com/brightdata/brightdata-mcp) | Web access at scale, SERP scraping without getting blocked | Local | API key | 2811 | 2026-12-21 |
 | [Oxylabs](https://github.com/oxylabs/oxylabs-mcp) | SERP and web scraping through the Oxylabs proxy network | Local | API key | 107 | 2026-12-17 |
+| [MartLLM](https://martllm.com/docs/mcp) | Reads a product or store page into structured JSON (name, price, description, up to 12 images) and returns ad videos from a page; media models behind it, not an SEO tool | Remote | API key | 1 | 2026-12-23 |
 
 **Endpoints for the remote ones**, so you do not have to dig through docs:
 
@@ -76,6 +77,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | Peec AI | `https://api.peec.ai/mcp` |
 | SEOmonitor | `https://mcp.seomonitor.com` |
 | RankSpot | `https://mcp.rankspot.ai` |
+| MartLLM | `https://api.martllm.com/mcp` (keyless read-only at `/mcp/public`) |
 
 ## Google Search Console
 
