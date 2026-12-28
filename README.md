@@ -170,6 +170,7 @@ The newest and fastest moving category. Most entries here are under a year old.
 | [maxaeo/maxaeo-ai-visibility-mcp](https://github.com/maxaeo/maxaeo-ai-visibility-mcp) | Local-first GEO and AEO audit covering llms.txt, schema and crawler readiness | Local | None | 2 | 2026-12-12 |
 | [migkast/seoforgpt-mcp](https://github.com/migkast/seoforgpt-mcp) | Brand visibility in AI answers, competitor monitoring and cited sources | Local | API key | 2 | 2026-10-29 |
 | [Instilla-AI/seontology-mcp-server](https://github.com/Instilla-AI/seontology-mcp-server) | Semantic SEO analysis using the SEOntology vocabulary | Local | None | 0 | 2025-09-04 |
+| [R7lab/geo-seo-mcp](https://github.com/R7lab/geo-seo-mcp) | GEO/AEO site audits, RFC 9309 AI crawler robots.txt checks, llms.txt grading, and schema/robots/llms.txt patch generation | Local | None | 0 | 2026-12-28 |
 
 ## Indexing, sitemaps and llms.txt
 
