@@ -149,6 +149,7 @@ See also SerpApi, Bright Data, Oxylabs and Apify in [Official servers](#official
 | [cmg8431/web-meta-scraper](https://github.com/cmg8431/web-meta-scraper) | Extracts Open Graph, JSON-LD and media metadata with SEO validation | Local | None | 12 | 2026-02-23 |
 | [mgsrevolver/seo-inspector-mcp](https://github.com/mgsrevolver/seo-inspector-mcp) | Scans a project for common on-page SEO issues without leaving the editor | Local | None | 7 | 2025-03-07 |
 | [Docker-Hunterpedia/seo-mcp-server](https://github.com/Docker-Hunterpedia/seo-mcp-server) | General SEO validation and analysis, ships as a Docker image | Local | None | 2 | 2026-12-02 |
+| [integrallis/rankcli](https://github.com/integrallis/rankcli) | 280+ technical SEO and AI-search checks, robots.txt and AI crawler access checks; also a hosted free endpoint | Local | None | 1 | 2026-12-26 |
 
 ## Page speed and Core Web Vitals
 
