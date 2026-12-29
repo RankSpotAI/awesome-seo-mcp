@@ -75,6 +75,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | Local Falcon | `https://mcp.localfalcon.com` |
 | Peec AI | `https://api.peec.ai/mcp` |
 | SEOmonitor | `https://mcp.seomonitor.com` |
+| Click Tool Suite | `https://clicktoolsuite.com/mcp` |
 | RankSpot | `https://mcp.rankspot.ai` |
 
 ## Google Search Console
@@ -149,6 +150,7 @@ See also SerpApi, Bright Data, Oxylabs and Apify in [Official servers](#official
 | [cmg8431/web-meta-scraper](https://github.com/cmg8431/web-meta-scraper) | Extracts Open Graph, JSON-LD and media metadata with SEO validation | Local | None | 12 | 2026-02-23 |
 | [mgsrevolver/seo-inspector-mcp](https://github.com/mgsrevolver/seo-inspector-mcp) | Scans a project for common on-page SEO issues without leaving the editor | Local | None | 7 | 2025-03-07 |
 | [Docker-Hunterpedia/seo-mcp-server](https://github.com/Docker-Hunterpedia/seo-mcp-server) | General SEO validation and analysis, ships as a Docker image | Local | None | 2 | 2026-12-02 |
+| [Click Tool Suite](https://clicktoolsuite.com/seo-mcp-server) | Page audits, indexing blocks, broken links, redirects, and the sentences where an internal link would fit | Remote | None | n/a | live |
 
 ## Page speed and Core Web Vitals
 
