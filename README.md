@@ -76,6 +76,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | Peec AI | `https://api.peec.ai/mcp` |
 | SEOmonitor | `https://mcp.seomonitor.com` |
 | RankSpot | `https://mcp.rankspot.ai` |
+| OpenGEO | `https://mcp.getopengeo.com/mcp` |
 
 ## Google Search Console
 
@@ -165,6 +166,7 @@ The newest and fastest moving category. Most entries here are under a year old.
 | --- | --- | --- | --- | --- | --- |
 | [RankSpot](https://www.rankspot.ai/) | Visibility across ChatGPT, Claude, Gemini and AI Overviews, plus weekly actions | Remote | OAuth | n/a | live |
 | [Peec AI](https://docs.peec.ai/mcp/introduction) | Brand visibility, sentiment and citations, official server | Remote | API key | n/a | live |
+| [OpenGEO](https://github.com/cooleryu/opengeo) | 14 technical AI search readiness checks (per-bot robots.txt, SSR readability, JSON-LD, canonicals, llms.txt) plus side-by-side rival URL diff (`check_ai_search`, `compare_ai_readiness`); [docs](https://getopengeo.com/mcp) | Remote | None | 26 | 2026-12-29 |
 | [thein-art/mcp-server-peecai](https://github.com/thein-art/mcp-server-peecai) | Community Peec.ai server with 38 tools and full CRUD | Local | API key | 2 | 2026-06-22 |
 | [bestaiinsider/ai-visibility-mcp](https://github.com/bestaiinsider/ai-visibility-mcp) | Audits robots.txt per bot, JSON-LD, llms.txt and brand mentions in answers | Local | API key | 1 | 2026-05-23 |
 | [maxaeo/maxaeo-ai-visibility-mcp](https://github.com/maxaeo/maxaeo-ai-visibility-mcp) | Local-first GEO and AEO audit covering llms.txt, schema and crawler readiness | Local | None | 2 | 2026-12-12 |
