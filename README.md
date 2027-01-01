@@ -76,6 +76,7 @@ Run by the vendor. These are the ones to reach for first if you already pay for 
 | Peec AI | `https://api.peec.ai/mcp` |
 | SEOmonitor | `https://mcp.seomonitor.com` |
 | RankSpot | `https://mcp.rankspot.ai` |
+| Sitemap Health Auditor | `https://sitemap.stunlist.com/mcp` |
 
 ## Google Search Console
 
@@ -179,6 +180,7 @@ The newest and fastest moving category. Most entries here are under a year old.
 | [mugoosse/sitemap-mcp-server](https://github.com/mugoosse/sitemap-mcp-server) | Fetches, parses and crawls sitemaps for any site | Local | None | 8 | 2026-08-08 |
 | [sharozdawa/indexnow-mcp](https://github.com/sharozdawa/indexnow-mcp) | Submits URLs via IndexNow and the Google Indexing API | Local | API key | 2 | 2026-03-22 |
 | [cyber-kani/indexnow-mcp](https://github.com/cyber-kani/indexnow-mcp) | IndexNow submissions to Bing, Yandex, Seznam and Naver | Local | API key | 1 | 2026-07-07 |
+| [stunlist1/sitemap-health-auditor](https://github.com/stunlist1/sitemap-health-auditor) | Finds a site's XML sitemap and checks sitemap URLs for 404s, redirects, noindex, robots.txt blocks and canonical problems (remote endpoint https://sitemap.stunlist.com/mcp) | Remote | None | 0 | 2027-01-01 |
 
 ## Marketplace and app store SEO
 
